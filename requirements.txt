@@ -1,0 +1,4 @@
+# Dependencias para comunicacao e flash do ESP32
+esptool
+pyserial
+platformio
